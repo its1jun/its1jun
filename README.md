@@ -1,4 +1,3 @@
-## Hi there 👋
 ## Projects
 
 ### Desktop Applications
