@@ -13,7 +13,7 @@
 - [Hnewtab](https://github.com/its1jun/Hnewtab)
 
 ### Themes & Customization
-- [Spotify-spicetify_Themes](https://github.com/its1jun/Spotify-spicetify_Themes)
+- [Spotify-Themes](https://github.com/its1jun/Spotify-Themes)
 - [yt-ambient](https://github.com/its1jun/yt-ambient)
 - [configs](https://github.com/its1jun/configs)
 
