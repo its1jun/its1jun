@@ -6,8 +6,8 @@
 
 ### Web & Browser
 #### Chromium
-- [Quick-Translator](https://github.com/its1jun/Quick-Translator)
-- [Personal Website](https://github.com/its1jun/its1jun.github.io)
+- [Quick-Translator](https://github.com/its1jun/Quick-Translator): Quickly access a translator from the browser toolbar.
+- [Personal Website](https://github.com/its1jun/its1jun.github.io): My personal website
 
 #### Gekko
 - [Hnewtab](https://github.com/its1jun/Hnewtab)
