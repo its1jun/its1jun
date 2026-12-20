@@ -10,7 +10,7 @@
 - [Personal Website](https://github.com/its1jun/its1jun.github.io): My personal website
 
 #### Gekko
-- [Hnewtab](https://github.com/its1jun/Hnewtab)
+- [Hnewtab](https://github.com/its1jun/Hnewtab): Theme for Zen Browser
 
 ### Themes & Customization
 - [Spotify-Themes](https://github.com/its1jun/Spotify-Themes)
