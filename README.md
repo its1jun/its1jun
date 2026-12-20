@@ -7,15 +7,15 @@
 ### Web & Browser
 #### Chromium
 - [Quick-Translator](https://github.com/its1jun/Quick-Translator): Quickly access a translator from the browser toolbar.
-- [Personal Website](https://github.com/its1jun/its1jun.github.io): My personal website
+- [Personal Website](https://github.com/its1jun/its1jun.github.io): My personal website.
 
 #### Gekko
-- [Hnewtab](https://github.com/its1jun/Hnewtab): Theme for Zen Browser
+- [Hnewtab](https://github.com/its1jun/Hnewtab): Theme for Zen Browser.
 
 ### Themes & Customization
-- [Spotify-Themes](https://github.com/its1jun/Spotify-Themes)
+- [Spotify-Themes](https://github.com/its1jun/Spotify-Themes): Theme for Spotify.
 - [yt-ambient](https://github.com/its1jun/yt-ambient)
-- [configs](https://github.com/its1jun/configs)
+- [configs](https://github.com/its1jun/configs): My config backups.
 
 ### Tools & Utilities
 - [its1junTools](https://github.com/its1jun/its1junTools)
